@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        width: 260px;
+        margin: 0;
+        padding: 14px;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #14161f;
+        color: #f4f6fb;
+      }
+      h1 { font-size: 14px; margin: 0 0 8px; }
+      label { display: block; font-size: 11px; color: #9aa3b2; margin-top: 8px; }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 4px;
+        padding: 6px 8px;
+        border-radius: 8px;
+        border: 1px solid rgba(255,255,255,0.14);
+        background: rgba(255,255,255,0.06);
+        color: #fff;
+        font-size: 12px;
+      }
+      button {
+        margin-top: 12px;
+        width: 100%;
+        padding: 8px;
+        border: none;
+        border-radius: 8px;
+        background: #5b8cff;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      #status { margin-top: 8px; font-size: 11px; color: #9aa3b2; }
+    </style>
+  </head>
+  <body>
+    <h1>Luma YouTube Music Bridge</h1>
+    <label>WebSocket Port</label>
+    <input id="port" type="number" placeholder="e.g. 54321" />
+    <label>Session Token</label>
+    <input id="token" type="text" placeholder="Paste token from Luma Settings" />
+    <button id="save">Connect</button>
+    <div id="status">Checking status...</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

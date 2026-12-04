@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Luma YouTube Music Bridge",
+  "version": "0.1.0",
+  "description": "Connects YouTube Music in your browser to the Luma desktop companion via localhost WebSocket.",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://music.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Luma Bridge"
+  }
+}
